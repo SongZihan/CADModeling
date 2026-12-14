@@ -1,0 +1,9 @@
+{
+  "model": "Muse-Glimmer-30B",
+  "precision": "BF16",
+  "reasoning": "high",
+  "prompt": "B_prompt.txt",
+  "codex_cli": "0.173.0",
+  "antigravity_cli": "1.5.25",
+  "codex_limit_seconds_from_first_batch_T12": 3600
+}

@@ -1,0 +1,48 @@
+{
+  "type": "llm",
+  "publisher": "unsloth",
+  "key": "unsloth/qwen3.8-27b",
+  "display_name": "Qwen3.8 27B",
+  "architecture": "qwen35",
+  "quantization": {
+    "name": "Q8_0",
+    "bits_per_weight": 8
+  },
+  "size_bytes": 29974693536,
+  "params_string": "27B",
+  "loaded_instances": [
+    {
+      "id": "cad-photo-q8",
+      "config": {
+        "context_length": 262144,
+        "eval_batch_size": 2048,
+        "physical_batch_size": 512,
+        "parallel": 1,
+        "flash_attention": true,
+        "context_checkpoints": 32,
+        "reasoning_budget_message": "",
+        "speculative_draft_mtp": true,
+        "speculative_draft_simple": false,
+        "speculative_draft_model": "",
+        "speculative_draft_max_tokens": 2,
+        "speculative_draft_min_tokens": 0,
+        "speculative_draft_min_continue_probability": 0.75,
+        "offload_kv_cache_to_gpu": true
+      }
+    }
+  ],
+  "max_context_length": 262144,
+  "format": "gguf",
+  "capabilities": {
+    "vision": true,
+    "trained_for_tool_use": true,
+    "reasoning": {
+      "allowed_options": [
+        "off",
+        "on"
+      ],
+      "default": "on"
+    }
+  },
+  "description": null
+}

@@ -1,0 +1,121 @@
+system,part,condition,gpu,attempts,requests,final_attempt_seconds,time_limit_reached
+Codex,P06,with_ruler,0,1,43,4191.677962,0
+Codex,P07,with_ruler,0,1,52,4985.179693,0
+Codex,P02,without_ruler,0,1,91,4982.285384,0
+Codex,P10,without_ruler,0,1,68,3786.477321,0
+Codex,P04,without_ruler,0,1,54,2137.56234,0
+Codex,P01,with_ruler,0,1,48,3877.64834,0
+Codex,P06,without_ruler,0,1,58,3493.597211,0
+Codex,P10,with_ruler,0,1,146,8978.670389,0
+Codex,P07,without_ruler,0,1,56,2710.677854,0
+Codex,P08,without_ruler,0,2,92,4301.119108,0
+Codex,P08,with_ruler,"[0, 1]",4,276,28049.936824,0
+Codex,P09,without_ruler,"[0, 1]",1,80,3602.931952,1
+Codex,P09,with_ruler,"[0, 1]",1,30,3601.210383,1
+Codex,P02,with_ruler,"[0, 1]",1,52,3602.653457,1
+Codex,P05,without_ruler,"[0, 1]",1,31,3602.257926,1
+Codex,P04,with_ruler,"[0, 1]",1,53,3604.112449,1
+Codex,P03,without_ruler,"[0, 1]",1,80,3601.14049,1
+Codex,P01,without_ruler,"[0, 1]",1,70,3602.00779,1
+Codex,P05,with_ruler,"[0, 1]",1,30,3601.365438,1
+Codex,P03,with_ruler,"[0, 1]",1,52,3600.971043,1
+Antigravity,P06,with_ruler,1,1,26,1337.286818,0
+Antigravity,P07,with_ruler,1,1,36,1856.554481,0
+Antigravity,P02,without_ruler,1,1,38,1575.376446,0
+Antigravity,P10,without_ruler,1,1,21,737.540795,0
+Antigravity,P04,without_ruler,1,1,64,2448.134877,0
+Antigravity,P01,with_ruler,1,1,28,2084.497482,0
+Antigravity,P06,without_ruler,1,1,84,3762.165885,0
+Antigravity,P10,with_ruler,1,1,18,1203.2249,0
+Antigravity,P07,without_ruler,1,1,20,911.219928,0
+Antigravity,P08,without_ruler,1,1,43,1609.107224,0
+Antigravity,P08,with_ruler,1,1,80,3887.158191,0
+Antigravity,P09,without_ruler,1,1,103,3700.323872,0
+Antigravity,P09,with_ruler,1,1,49,1923.771641,0
+Antigravity,P02,with_ruler,1,1,34,1806.646039,0
+Antigravity,P05,without_ruler,1,1,32,1515.078395,0
+Antigravity,P04,with_ruler,1,1,19,1078.256,0
+Antigravity,P03,without_ruler,1,1,43,2212.689498,0
+Antigravity,P01,without_ruler,1,1,6,147.517172,0
+Antigravity,P05,with_ruler,1,1,29,1750.136219,0
+Antigravity,P03,with_ruler,1,1,16,723.484635,0
+Codex,P28,with_ruler,"[0, 1]",1,47,3601.136533,1
+Codex,P23,with_ruler,"[0, 1]",1,30,3600.779261,1
+Codex,P18,without_ruler,"[0, 1]",1,30,3600.758796,1
+Codex,P21,with_ruler,"[0, 1]",1,48,3600.965229,1
+Codex,P19,without_ruler,"[0, 1]",1,55,3600.798794,1
+Codex,P13,with_ruler,"[0, 1]",1,47,3601.111182,1
+Codex,P17,without_ruler,"[0, 1]",1,79,3601.168429,1
+Codex,P20,without_ruler,"[0, 1]",1,61,3601.312122,1
+Codex,P25,without_ruler,"[0, 1]",1,30,3601.405575,1
+Codex,P14,without_ruler,"[0, 1]",1,70,3601.181153,1
+Codex,P22,with_ruler,"[0, 1]",1,15,3600.669916,1
+Codex,P29,without_ruler,"[0, 1]",1,45,3601.011382,1
+Codex,P26,with_ruler,"[0, 1]",1,53,3603.163744,1
+Codex,P14,with_ruler,"[0, 1]",1,43,3600.717705,1
+Codex,P12,with_ruler,"[0, 1]",1,26,3600.724188,1
+Codex,P17,with_ruler,"[0, 1]",1,30,3600.99279,1
+Codex,P26,without_ruler,"[0, 1]",1,43,3603.072987,1
+Codex,P16,with_ruler,"[0, 1]",1,29,3601.304195,1
+Codex,P15,with_ruler,"[0, 1]",1,22,3600.778813,1
+Codex,P24,without_ruler,"[0, 1]",1,67,3601.277498,1
+Codex,P22,without_ruler,"[0, 1]",1,39,3600.809606,1
+Codex,P25,with_ruler,"[0, 1]",1,19,3600.866965,1
+Codex,P12,without_ruler,"[0, 1]",1,38,3600.892597,1
+Codex,P23,without_ruler,"[0, 1]",1,38,3603.009866,1
+Codex,P13,without_ruler,"[0, 1]",1,63,3601.13238,1
+Codex,P21,without_ruler,"[0, 1]",1,77,3601.759039,1
+Codex,P30,with_ruler,"[0, 1]",1,46,3600.896575,1
+Codex,P24,with_ruler,"[0, 1]",1,34,3600.792976,1
+Codex,P11,with_ruler,"[0, 1]",1,36,3600.838177,1
+Codex,P19,with_ruler,"[0, 1]",1,16,3600.608584,1
+Codex,P27,with_ruler,"[0, 1]",1,53,3601.65978,1
+Codex,P30,without_ruler,"[0, 1]",1,50,3136.70926,0
+Codex,P29,with_ruler,"[0, 1]",1,34,3600.667798,1
+Codex,P28,without_ruler,"[0, 1]",1,49,3600.880014,1
+Codex,P18,with_ruler,"[0, 1]",1,27,3600.793988,1
+Codex,P27,without_ruler,"[0, 1]",1,71,3602.619764,1
+Codex,P15,without_ruler,"[0, 1]",1,45,3600.764267,1
+Codex,P11,without_ruler,"[0, 1]",1,46,3600.879569,1
+Codex,P20,with_ruler,"[0, 1]",1,26,3600.903334,1
+Codex,P16,without_ruler,"[0, 1]",1,26,2110.785438,0
+Antigravity,P28,with_ruler,1,1,17,1013.680548,0
+Antigravity,P23,with_ruler,1,2,11,749.178064,0
+Antigravity,P18,without_ruler,1,1,28,1429.151178,0
+Antigravity,P21,with_ruler,1,1,12,371.769967,0
+Antigravity,P19,without_ruler,1,1,69,2519.07975,0
+Antigravity,P13,with_ruler,1,1,49,1804.810473,0
+Antigravity,P17,without_ruler,1,1,10,386.917822,0
+Antigravity,P20,without_ruler,1,1,21,617.01706,0
+Antigravity,P25,without_ruler,1,1,27,998.485083,0
+Antigravity,P14,without_ruler,1,1,41,1455.965145,0
+Antigravity,P22,with_ruler,1,1,17,504.920248,0
+Antigravity,P29,without_ruler,1,1,23,1121.596272,0
+Antigravity,P26,with_ruler,1,1,75,2470.674907,0
+Antigravity,P14,with_ruler,1,1,82,5004.909441,0
+Antigravity,P12,with_ruler,1,1,21,1614.878474,0
+Antigravity,P17,with_ruler,1,1,18,1046.655546,0
+Antigravity,P26,without_ruler,1,1,35,1329.381462,0
+Antigravity,P16,with_ruler,1,1,12,367.00597,0
+Antigravity,P15,with_ruler,1,2,3,110.392665,0
+Antigravity,P24,without_ruler,1,1,16,510.959759,0
+Antigravity,P22,without_ruler,1,1,53,2434.841399,0
+Antigravity,P25,with_ruler,1,1,21,2070.749646,0
+Antigravity,P12,without_ruler,1,1,11,370.369308,0
+Antigravity,P23,without_ruler,1,1,58,1977.984218,0
+Antigravity,P13,without_ruler,1,1,5,153.377842,0
+Antigravity,P21,without_ruler,1,1,87,4586.918317,0
+Antigravity,P30,with_ruler,1,1,19,1135.60392,0
+Antigravity,P24,with_ruler,1,1,18,937.59764,0
+Antigravity,P11,with_ruler,1,1,64,2852.048324,0
+Antigravity,P19,with_ruler,1,1,20,1212.37131,0
+Antigravity,P27,with_ruler,1,1,50,1889.351149,0
+Antigravity,P30,without_ruler,1,1,21,836.135353,0
+Antigravity,P29,with_ruler,1,1,14,769.659956,0
+Antigravity,P28,without_ruler,1,1,36,2283.436294,0
+Antigravity,P18,with_ruler,1,1,30,1922.242963,0
+Antigravity,P27,without_ruler,1,1,25,931.910778,0
+Antigravity,P15,without_ruler,1,1,42,1637.626131,0
+Antigravity,P11,without_ruler,1,1,76,3573.948601,0
+Antigravity,P20,with_ruler,1,1,98,4939.677906,0
+Antigravity,P16,without_ruler,1,1,22,1100.165265,0

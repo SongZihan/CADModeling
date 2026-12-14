@@ -1,0 +1,22 @@
+{
+  "experiment": "B",
+  "seed": 20261202,
+  "cadquery": "2.8.0",
+  "python": "3.12.14",
+  "codex": {
+    "cli": "0.171.0-alpha.13.2",
+    "model": "gpt-6.2-astra",
+    "reasoning": "high",
+    "sandbox": "mxc",
+    "synthetic_volume_mm3": 24
+  },
+  "antigravity": {
+    "cli": "1.5.22",
+    "model": "gemini-4-neon-high",
+    "reasoning": "high",
+    "sandbox": "accept-edits / proceed-in-sandbox",
+    "synthetic_volume_mm3": 24
+  },
+  "completion": "natural end",
+  "planned_total": 40
+}
