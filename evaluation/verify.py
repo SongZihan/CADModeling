@@ -33,6 +33,8 @@ def main():
     parser.add_argument("--photos", action="store_true")
     parser.add_argument("--results", action="store_true")
     args = parser.parse_args()
+    if not __debug__:
+        raise SystemExit("Verification requires assertions. Run Python without -O or -OO.")
     files = set()
     for line in (root / "SHA256SUMS.txt").read_text().splitlines():
         digest, name = line.split("  ", 1)
@@ -61,6 +63,7 @@ def main():
     if args.results:
         for name in ["main", "supplementary", "sensitivity"]:
             for file in (root / "results" / name).glob("*.csv"):
+                # Run times and log annotations cannot be derived from geometry.
                 if file.name not in ["runs.csv", "timing_and_behavior.csv"]:
                     compare(file, root / "recomputed" / name / file.name)
         print("Recomputed tables match the archived results.")

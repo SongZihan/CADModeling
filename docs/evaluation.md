@@ -1,6 +1,6 @@
 # Evaluation
 
-A task succeeds when a submitted STEP can be read and contains at least one valid solid of positive volume. A valid file can still have the wrong shape.
+A task succeeds when a submitted STEP can be read and contains at least one solid. The loader checks every solid for validity and positive volume. A file with several solids counts as one successful reconstruction. Of the 336 successful main tasks, 327 yielded one solid, eight yielded two and one yielded three.
 
 ## Geometry
 
@@ -12,6 +12,8 @@ For a reference diagonal D in millimetres, candidates within max(0.025 mm, 0.001
 * **3D IoU** is intersection volume divided by union volume. Each part's solids are combined before intersection.
 * **PETG** is a sensitivity scenario. The design scales uniformly by 0.998 and registration runs again. The actual printed parts were not individually calibrated.
 
+For the P21 link reconstructed by Inkling-2-Mini with the square, the Boolean intersection conflicted with estimates from the solid differences. We integrated cross sections at each fixed registration pose. [Details and verification](p21.md).
+
 For A and B, the design calculation reuses the published rigid transforms and archived RMS. C reruns registration. The strict sensitivity analysis refits the 336 main reconstructions using only minimum RMS. Two without-ruler intersections returned zero despite conflicting solid differences (Muse P04 and DaisyRose P23). Their strict IoUs are blank. Substitute 0 for both, then 1 for both, to bound the all-task means.
 
 ## Statistics
@@ -21,6 +23,8 @@ A and B use six systems. Within each system, ruler comparisons include parts wit
 Differences are rounded to six decimals. Tests use the two-sided Wilcoxon signed-rank normal approximation, omitting zero differences from the ranks. Holm families are separate by reference and metric, with six ruler tests or 15 system comparisons per condition. C has three comparisons per condition. A negative MRE change or positive IoU change is an improvement.
 
 ## Timing and stopping rules
+
+The 240 direct tasks comprise 122 single attempts, 69 two-attempt runs and 49 three-attempt runs. The task records are in [timing_and_behavior.csv](../results/main/timing_and_behavior.csv). The time and behavior columns are archived observations, so the geometry scripts do not regenerate them.
 
 A reports cumulative model response seconds. B reports elapsed seconds. Excluding pairs with an infrastructure interruption leaves 27 matched tasks per condition. Behavior flags record available evidence. An unconfirmed revision may reflect incomplete logs.
 

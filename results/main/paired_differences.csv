@@ -907,7 +907,7 @@ design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P15,-0.359311
 design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P16,0.045041
 design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P17,-0.110475
 design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P19,-0.01816
-design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P21,-0.276286
+design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P21,-0.17863
 design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P24,0.054915
 design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P25,-0.006932
 design,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P27,-0.163223
@@ -995,7 +995,7 @@ design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P15,-0.312671
 design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P16,-0.365619
 design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P17,-0.210814
 design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P19,-0.007273
-design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P21,-0.187215
+design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P21,-0.089559
 design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P24,0.058834
 design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P25,0.0571
 design,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P27,-0.250383
@@ -1083,7 +1083,7 @@ design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P15,0.208941
 design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P16,0.150849
 design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P17,0.129238
 design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P19,-0.265542
-design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P21,-0.123936
+design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P21,-0.221592
 design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P24,-0.374202
 design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P25,-0.107897
 design,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P27,0.27517
@@ -1105,7 +1105,7 @@ design,with_ruler,iou,Inkling-2-Mini,Codex,P15,0.619319
 design,with_ruler,iou,Inkling-2-Mini,Codex,P16,0.600013
 design,with_ruler,iou,Inkling-2-Mini,Codex,P17,0.503897
 design,with_ruler,iou,Inkling-2-Mini,Codex,P19,0.631179
-design,with_ruler,iou,Inkling-2-Mini,Codex,P21,0.464839
+design,with_ruler,iou,Inkling-2-Mini,Codex,P21,0.367184
 design,with_ruler,iou,Inkling-2-Mini,Codex,P24,0.325296
 design,with_ruler,iou,Inkling-2-Mini,Codex,P25,0.442949
 design,with_ruler,iou,Inkling-2-Mini,Codex,P27,0.582034
@@ -1127,7 +1127,7 @@ design,with_ruler,iou,Inkling-2-Mini,Antigravity,P15,0.619419
 design,with_ruler,iou,Inkling-2-Mini,Antigravity,P16,0.614797
 design,with_ruler,iou,Inkling-2-Mini,Antigravity,P17,0.576394
 design,with_ruler,iou,Inkling-2-Mini,Antigravity,P19,0.630068
-design,with_ruler,iou,Inkling-2-Mini,Antigravity,P21,0.525659
+design,with_ruler,iou,Inkling-2-Mini,Antigravity,P21,0.428003
 design,with_ruler,iou,Inkling-2-Mini,Antigravity,P24,0.327066
 design,with_ruler,iou,Inkling-2-Mini,Antigravity,P25,0.501774
 design,with_ruler,iou,Inkling-2-Mini,Antigravity,P27,0.583233
@@ -2107,7 +2107,7 @@ petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P15,-0.355251
 petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P16,0.044777
 petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P17,-0.108026
 petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P19,-0.016817
-petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P21,-0.279701
+petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P21,-0.182204
 petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P24,0.05617
 petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P25,-0.006891
 petg,with_ruler,iou,Qwen3.8-27B,Inkling-2-Mini,P27,-0.162027
@@ -2195,7 +2195,7 @@ petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P15,-0.313106
 petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P16,-0.365728
 petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P17,-0.21356
 petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P19,-0.007599
-petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P21,-0.185969
+petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P21,-0.088472
 petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P24,0.058597
 petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P25,0.055432
 petg,with_ruler,iou,DaisyRose-27B,Inkling-2-Mini,P27,-0.25577
@@ -2283,7 +2283,7 @@ petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P15,0.206687
 petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P16,0.151553
 petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P17,0.127987
 petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P19,-0.266361
-petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P21,-0.125122
+petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P21,-0.222619
 petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P24,-0.375479
 petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P25,-0.105037
 petg,with_ruler,iou,Inkling-2-Mini,Muse-Glimmer-30B,P27,0.274846
@@ -2305,7 +2305,7 @@ petg,with_ruler,iou,Inkling-2-Mini,Codex,P15,0.617026
 petg,with_ruler,iou,Inkling-2-Mini,Codex,P16,0.601808
 petg,with_ruler,iou,Inkling-2-Mini,Codex,P17,0.51046
 petg,with_ruler,iou,Inkling-2-Mini,Codex,P19,0.629173
-petg,with_ruler,iou,Inkling-2-Mini,Codex,P21,0.469515
+petg,with_ruler,iou,Inkling-2-Mini,Codex,P21,0.372018
 petg,with_ruler,iou,Inkling-2-Mini,Codex,P24,0.319891
 petg,with_ruler,iou,Inkling-2-Mini,Codex,P25,0.452057
 petg,with_ruler,iou,Inkling-2-Mini,Codex,P27,0.589964
@@ -2327,7 +2327,7 @@ petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P15,0.617292
 petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P16,0.616408
 petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P17,0.57457
 petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P19,0.629173
-petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P21,0.533294
+petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P21,0.435797
 petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P24,0.321113
 petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P25,0.507955
 petg,with_ruler,iou,Inkling-2-Mini,Antigravity,P27,0.585012

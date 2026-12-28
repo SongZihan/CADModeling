@@ -19,6 +19,7 @@ def write(path, rows):
 
 
 def test(values, metric):
+    # Decide ties at the precision used for the archived paired differences.
     v = np.round(values, 6)
     nz = v[v != 0]
     ranks = rankdata(abs(nz))
@@ -62,6 +63,8 @@ def analyze(group, source, destination):
             valid = {s: sets[ref, s, c] for s in models}
             shared = set.intersection(*(set(v) for v in valid.values()))
             for model, v in valid.items():
+                # MRE needs a valid shape. Failed tasks contribute zero to IoU,
+                # so its denominator stays at 30 even when some outputs are missing.
                 summary.append(
                     dict(
                         reference=ref,
@@ -76,6 +79,8 @@ def analyze(group, source, destination):
             for metric in ["mre_pct", "iou"]:
                 family = []
                 for a, b in combinations(models, 2):
+                    # Use the same part set for all 15 main contrasts in a condition.
+                    # Appendix C uses the successes shared by each pair of workflows.
                     parts = shared if main else valid[a].keys() & valid[b].keys()
                     delta = [
                         valid[b][p][metric] - valid[a][p][metric] for p in sorted(parts)

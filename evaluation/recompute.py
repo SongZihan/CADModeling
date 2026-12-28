@@ -34,6 +34,8 @@ def calculate(job):
     results = []
     for mode in modes:
         target = shrunk if mode == "petg" else design
+        # Only A and B have archived design poses. Refit the shrunken reference
+        # and the extra Muse runs because those targets or inputs differ.
         if mode == "design" and pose:
             rot = json.loads(pose["rotation"])
             shift = json.loads(pose["translation"])
@@ -52,6 +54,8 @@ def calculate(job):
         mre = 100 * np.mean(abs(size / refsize - 1))
         placed = aligned(solid, rot, shift)
         iou = common(target, placed)
+        # In a strict fit a zero intersection can conflict with both cuts.
+        # Leave such scores blank so they cannot be counted as failures.
         if strict and iou == 0:
             estimates = [
                 x.Volume() - x.cut(y).Volume()
@@ -86,6 +90,7 @@ def main(strict=False):
                 groups["supplementary"].extend(values)
             else:
                 groups["main"].extend(values)
+                # The direct Muse control is shared with C and was run only once.
                 if row["system"] == "Muse-Glimmer-30B":
                     groups["supplementary"].extend(values)
             if (i + 1) % 40 == 0:

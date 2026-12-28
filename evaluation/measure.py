@@ -16,6 +16,7 @@ from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
 from OCP.gp import gp_Trsf
 from scipy.spatial import cKDTree
 import cadquery as cq
+from link_sections import link_intersection
 
 BOPAlgo_Options.SetParallelMode_s(False)
 
@@ -35,6 +36,15 @@ def aligned(s, r, t):
 
 
 def common(a, b):
+    va, vb = a.Volume(), b.Volume()
+    # Use the validated section integral for the link and recessed plate.
+    # Outside that geometry, preserve the original Boolean method.
+    overlap = link_intersection(a, b, va, vb)
+    if overlap is None:
+        overlap = link_intersection(b, a, vb, va)
+    if overlap is not None:
+        return overlap / (va + vb - overlap)
+
     args = TopTools_ListOfShape()
     args.Append(a.wrapped)
     tool = TopTools_ListOfShape()
@@ -47,7 +57,6 @@ def common(a, b):
     if not op.IsDone():
         raise RuntimeError("Boolean common failed")
     inter = sum(s.Volume() for s in cq.Shape.cast(op.Shape()).Solids())
-    va, vb = a.Volume(), b.Volume()
     if not -1e-7 <= inter <= min(va, vb) + 1e-6 * min(va, vb):
         raise ValueError((va, vb, inter))
     return min(1.0, max(0.0, inter / (va + vb - inter)))

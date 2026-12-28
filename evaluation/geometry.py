@@ -49,6 +49,8 @@ def proper(frame):
     return frame
 
 
+# Axis order alone gives six frames. Keep the four sign choices per order
+# that preserve handedness, so mirrored parts cannot match by reflection.
 PERMS = [
     np.eye(3)[:, p] * s
     for p in itertools.permutations(range(3))
@@ -170,6 +172,7 @@ def register(m, g, strict=False):
     if strict:
         chosen = min(options, key=lambda x: x[0])
     residual, r, t, _ = chosen
+    # ICP works on centered samples. Apply the pose to the original STEP coordinates.
     shift = g.center + t - r @ m.center
     dims = extents(m.shape, r, shift)
     diag = np.linalg.norm(g.size)
