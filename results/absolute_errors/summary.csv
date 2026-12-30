@@ -1,0 +1,13 @@
+system,condition,tasks,valid_solids,median_max_error_valid_mm,within_0p5_mm,within_1_mm,within_2_mm
+Qwen3.8-27B,without_ruler,30,25,12.0,0,0,0
+Qwen3.8-27B,with_ruler,30,28,10.5,0,0,0
+DaisyRose-27B,without_ruler,30,27,16.0,0,0,0
+DaisyRose-27B,with_ruler,30,29,12.0,0,0,1
+Inkling-2-Mini,without_ruler,30,24,23.4618105,0,0,0
+Inkling-2-Mini,with_ruler,30,25,12.2875,0,0,0
+Muse-Glimmer-30B,without_ruler,30,28,22.8513785,0,0,0
+Muse-Glimmer-30B,with_ruler,30,30,20.0,0,0,0
+Codex,without_ruler,30,30,11.181383,10,11,13
+Codex,with_ruler,30,30,0.8,8,22,29
+Antigravity,without_ruler,30,30,0.5,16,18,21
+Antigravity,with_ruler,30,30,0.5,19,30,30

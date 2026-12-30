@@ -8,7 +8,7 @@ For P10, the reconstructed base has the correct length, but the part is 5 mm too
 
 ## Dataset
 
-The [task index](data/task_index.csv) links each task to three views, a design and, when available, a reconstructed STEP file. The repository includes 30 designs and 420 reconstructions. The [180 photographs](https://github.com/SongZihan/CADModeling/releases/download/v1.0.0/photos.zip) are a separate download. [File layout and capture notes](docs/dataset.md)
+The [task index](data/task_index.csv) links each task to three views, a design and, when available, a reconstructed STEP file. The repository includes 30 designs and 420 reconstructions. The [180 photographs](https://github.com/SongZihan/CADModeling/releases/download/v1.1.0/photos.zip) are a separate download. [File layout and capture notes](docs/dataset.md)
 
 ## Experiments
 
@@ -35,6 +35,12 @@ Each cell gives **without ruler / with ruler** for the same 30 parts. MRE averag
 
 Only Codex and Inkling-2-Mini showed significant paired improvements on both metrics after Holm correction. For Antigravity, the mean error fell sharply while the median paired change was zero. [Per-task measurements](results/main/metrics.csv) · [Paired tests](results/main/tests.csv)
 
+## Absolute errors in the three overall dimensions
+
+The [per-task table](results/absolute_errors/spans.csv) contains the design dimensions, registered dimensions and absolute errors for the 360 tasks in experiments A and B. The [summary](results/absolute_errors/summary.csv) gives the counts for Table 6. With the square, all three errors were at most 1 mm for 22 of 30 Codex reconstructions and 30 of 30 Antigravity reconstructions.
+
+See [how to reproduce the absolute errors](docs/absolute_errors.md) for the measurement procedure, thresholds and treatment of failed tasks.
+
 ## Reproduce the measurements
 
 The scripts score the archived STEP models. They do not call the models or rerun the agents. Task-level timing and behavior records are inputs, as described in the [evaluation notes](docs/evaluation.md).
@@ -45,6 +51,7 @@ Use Python 3.12 in a fresh virtual environment. Run these commands from the repo
 python -m pip install -r requirements.txt
 python evaluation/verify.py
 python evaluation/check_p21.py
+python evaluation/screen_spans.py
 python evaluation/recompute.py
 python evaluation/statistics_analysis.py
 python evaluation/sensitivity.py
@@ -55,11 +62,11 @@ New tables go to `recomputed/`. The [evaluation notes](docs/evaluation.md) descr
 
 ## Photographs
 
-Download [photos.zip](https://github.com/SongZihan/CADModeling/releases/download/v1.0.0/photos.zip) and place it in the repository root. Extract it once and verify the individual files.
+Download [photos.zip](https://github.com/SongZihan/CADModeling/releases/download/v1.1.0/photos.zip) and place it in the repository root. Extract it once and verify the individual files.
 
 ```sh
 python -m zipfile -e photos.zip .
 python evaluation/verify.py --photos
 ```
 
-The [v1.0.0 release](https://github.com/SongZihan/CADModeling/releases/tag/v1.0.0) includes [the checksum for photos.zip](https://github.com/SongZihan/CADModeling/releases/download/v1.0.0/photos.zip.sha256). The public photographs retain the original decoded pixels and orientation. Location and device metadata have been removed.
+The [v1.1.0 release](https://github.com/SongZihan/CADModeling/releases/tag/v1.1.0) includes [the checksum for photos.zip](https://github.com/SongZihan/CADModeling/releases/download/v1.1.0/photos.zip.sha256). The public photographs retain the original decoded pixels and orientation. Location and device metadata have been removed.
